@@ -8,6 +8,7 @@ function App() {
   return (
     <div>
       <h1>Hello React CI/CD Pipeline</h1>
+      <h1></h1>
     </div>
   );
 }
